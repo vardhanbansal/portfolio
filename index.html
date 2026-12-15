@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vardhan Bansal portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for an ERP functional consultant and data analyst. Visitors scroll through a hero with an illustrated data-migration scene, a career timeline, experience, projects, skills, certifications and contact details. Deep navy design with sky blue and pink accents, like a personal resume website or CV landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071a2e;--panel:#10304f;--line:#1f4568;--ink:#ffffff;--soft:#b9cbe0;--sky:#8fd3ff;--pink:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,svg{max-width:100%}
+a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:600}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:300;margin-bottom:28px}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 12px}
+ul{margin:0;padding-left:20px}
+li{margin:6px 0;color:var(--soft)}
+li::marker{color:var(--sky)}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--deep)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo{display:inline-flex;align-items:center;gap:10px;letter-spacing:.01em}
+.logo b{color:var(--pink)}
+.mono{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--sky),var(--pink));color:var(--bg);font-size:15px;font-weight:700;transition:transform .2s}
+.logo:hover .mono{transform:rotate(-8deg) scale(1.05)}
+.links{display:flex;gap:4px}
+.links a{color:var(--soft);text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
+.links a:hover{color:var(--ink);background:var(--panel)}
+.menu{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--panel);cursor:pointer;padding:0;flex:none;place-items:center}
+.menu i,.menu i::before,.menu i::after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .2s,background .2s}
+.menu i::before,.menu i::after{content:"";position:absolute;left:0}
+.menu i::before{top:-6px}.menu i::after{top:6px}
+nav.open .menu i{background:transparent}
+nav.open .menu i::before{transform:translateY(6px) rotate(45deg)}
+nav.open .menu i::after{transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:820px){
+  nav .wrap{height:60px;gap:12px}
+  .menu{display:grid}
+  .links{display:none;position:absolute;left:0;right:0;top:60px;flex-direction:column;gap:2px;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px) 18px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+  nav.open .links{display:flex}
+  .links a{font-size:17px;padding:14px 12px}
+  .links a.cta{text-align:center;margin-top:8px;border-radius:999px}
+}
+@media(max-width:380px){.logo{font-size:18px}.mono{width:34px;height:34px;font-size:14px}}
+.cta{background:var(--pink);color:#fff!important;font-weight:600}
+.cta:hover{background:#ff7a9f!important}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);padding-block:clamp(32px,5vw,64px)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.art{max-width:560px;margin:0 auto;width:100%}}
+@media(max-width:600px){body{font-size:16px}.hero h1{margin-bottom:16px}.role{font-size:16px}.btns{margin-bottom:22px}.btn{flex:1 1 auto;justify-content:center}}
+@media(max-height:500px) and (min-width:901px){.hero{min-height:0}}
+.role{color:var(--sky);font-weight:500;font-size:18px;margin-bottom:14px}
+.hero h1{font-size:clamp(46px,7.5vw,92px);font-weight:300;letter-spacing:-.02em;margin-bottom:22px}
+.hero h1 strong{font-weight:700;display:block}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--sky);color:var(--sky)}
+.btn:hover{background:var(--sky);color:var(--bg)}
+.btn.p{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.p:hover{background:#ff7a9f}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--soft);font-size:15px}
+.meta span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pink);margin-right:8px;vertical-align:middle}
+.art svg{width:100%;height:auto;display:block}
+@keyframes flow{to{stroke-dashoffset:-40}}
+.pipe{stroke-dasharray:8 12;animation:flow 1.6s linear infinite}
+
+/* timeline */
+.axis{position:relative}
+.yrs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));color:var(--soft);font-size:14px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-left:var(--lab)}
+.tl{--lab:clamp(120px,22%,240px)}
+.row{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row .n{font-weight:600;font-size:16px;padding-right:12px;line-height:1.3}
+.row .n small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.track{position:relative;height:34px;background:repeating-linear-gradient(90deg,transparent 0 calc(20% - 1px),var(--line) calc(20% - 1px) 20%)}
+.bar{position:absolute;top:5px;height:24px;border-radius:6px;min-width:10px}
+.bar span{position:absolute;left:0;top:100%;margin-top:2px;font-size:13px;color:var(--soft);white-space:nowrap}
+.row.tall .track{height:46px}
+@media(max-width:640px){
+  .tl{--lab:0px}
+  .yrs{margin-left:0;font-size:13px}
+  .row{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 0 12px}
+  .row .n{padding-right:0}
+}
+
+/* experience */
+.jobs{display:grid;gap:20px}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px;padding:28px;background:var(--panel);border-radius:18px}
+@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr);gap:10px;padding:22px}}
+.when{color:var(--sky);font-weight:600;font-size:15px}
+.org{color:var(--soft);font-size:15px;margin-top:6px}
+.job h3{margin-bottom:10px}
+
+/* projects */
+.proj{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border-radius:18px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:14px}
+.card.f{background:linear-gradient(160deg,#123a60,#0f2e4d)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--bg);background:var(--sky);border-radius:999px;padding:3px 12px;align-self:flex-start}
+.tag.k{background:var(--pink);color:#fff}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0}
+.steps b{font-weight:600;font-size:14px;padding:8px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.steps b:first-child{border-color:var(--sky);color:var(--sky)}
+.steps b:last-child{border-color:var(--pink);color:var(--pink)}
+.steps i{color:var(--soft);font-style:normal}
+.chart{display:flex;align-items:flex-end;gap:8px;height:120px;padding:12px;background:var(--bg);border-radius:12px}
+.chart div{flex:1;border-radius:4px 4px 0 0;background:var(--sky)}
+.chart div:nth-child(5){background:var(--pink)}
+.note{font-size:13px;color:var(--soft);margin:-6px 0 0}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.sk{padding:24px;border-radius:18px;border:1px solid var(--line)}
+.sk h3{font-size:18px;margin-bottom:14px;color:var(--sky)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--panel);padding:6px 14px;border-radius:999px;font-size:15px}
+
+/* certs + edu */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.cert{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.cert .dot{width:12px;height:12px;border-radius:50%;background:var(--pink);margin-top:7px;grid-row:span 2}
+.cert strong{font-weight:600}
+.cert small{color:var(--soft);font-size:14px}
+.edu{background:var(--panel);border-radius:18px;padding:26px;margin-bottom:16px}
+.edu .when{margin-bottom:8px}
+.edu p{color:var(--soft);margin:8px 0 0}
+
+/* contact */
+.contact{background:var(--pink);color:#fff;text-align:center}
+.contact h2{font-weight:300;margin-bottom:14px}
+.contact p{max-width:36em;margin:0 auto 28px;font-size:19px}
+.cl{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.cl a,.cl span{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;background:#fff;color:var(--bg);font-weight:600;text-decoration:none}
+.cl a:hover{background:var(--bg);color:#fff}
+@media(max-width:600px){.cl{flex-direction:column;align-items:stretch}.cl a{justify-content:center;overflow-wrap:anywhere;text-align:center}.contact p{font-size:17px}}
+@media(max-width:600px){.card,.edu,.sk{border-radius:14px}.chips span{font-size:14px}.steps b{font-size:13px;padding:7px 10px}}
+.cl a:focus-visible{outline-color:var(--bg)}
+footer{background:var(--deep);color:var(--soft);font-size:14px;text-align:center;padding:24px 16px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Portfolio home"><span class="mono">VB</span><span>Portfolio<b>.</b></span></a>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i></button>
+    <div class="links" id="links">
+      <a href="#journey">Journey</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certs">Credentials</a>
+      <a class="cta" href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band" id="top" style="padding-block:0">
+  <div class="wrap hero">
+    <div>
+      <div class="role">ERP Functional Consultant · Data &amp; AI</div>
+      <h1>Vardhan <strong>Bansal</strong></h1>
+      <p class="lead">B.Tech graduate in Computer Science (AI &amp; ML) with hands-on ERP consulting experience. I bridge business processes and technology: gathering requirements, migrating data, testing, training users, and turning data into decisions with Python and Power BI.</p>
+      <div class="btns">
+        <a class="btn p" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <div class="meta"><span>Gurugram, Haryana</span><span>Infor LN · Power BI · Python</span><span>Open to opportunities</span></div>
+    </div>
+
+    <div class="art" aria-label="Illustration: business data flowing from a CRM into an ERP system and onto an analytics dashboard">
+      <svg viewBox="0 0 560 480" role="img">
+        <title>Data flowing from CRM to ERP to dashboard</title>
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4a76"/><stop offset="1" stop-color="#10304f"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a9f"/><stop offset="1" stop-color="#e2426f"/></linearGradient>
+          <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3e2ff"/><stop offset="1" stop-color="#6fbdf0"/></linearGradient>
+        </defs>
+        <!-- backdrop grid -->
+        <g stroke="#163a5e" stroke-width="1">
+          <path d="M0 80H560M0 160H560M0 240H560M0 320H560M0 400H560M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M480 0V480"/>
+        </g>
+        <circle cx="430" cy="110" r="120" fill="#123a60" opacity=".6"/>
+
+        <!-- pipes -->
+        <path class="pipe" d="M150 150 C210 150 200 235 250 235" fill="none" stroke="#8fd3ff" stroke-width="3"/>
+        <path class="pipe" d="M370 235 C420 235 410 320 420 335" fill="none" stroke="#ff5c8a" stroke-width="3"/>
+
+        <!-- CRM card -->
+        <ellipse cx="95" cy="222" rx="70" ry="8" fill="#061527" opacity=".6"/>
+        <rect x="30" y="92" width="130" height="122" rx="14" fill="url(#g1)" stroke="#2b5c88"/>
+        <rect x="30" y="92" width="130" height="28" rx="14" fill="#2b5c88"/>
+        <rect x="30" y="106" width="130" height="14" fill="#2b5c88"/>
+        <text x="46" y="111" fill="#fff" font-size="13" font-weight="600" font-family="Hanken Grotesk,sans-serif">Salesforce</text>
+        <g fill="#8fd3ff"><rect x="46" y="134" width="60" height="7" rx="3"/><rect x="46" y="152" width="90" height="7" rx="3" opacity=".7"/><rect x="46" y="170" width="74" height="7" rx="3" opacity=".7"/><rect x="46" y="188" width="50" height="7" rx="3" opacity=".7"/></g>
+
+        <!-- ERP server -->
+        <ellipse cx="310" cy="318" rx="80" ry="9" fill="#061527" opacity=".6"/>
+        <g>
+          <rect x="250" y="160" width="120" height="150" rx="12" fill="#163f66" stroke="#2b5c88"/>
+          <rect x="250" y="160" width="22" height="150" rx="10" fill="#0f2e4d"/>
+          <rect x="262" y="176" width="96" height="34" rx="6" fill="#0a2540"/>
+          <rect x="262" y="218" width="96" height="34" rx="6" fill="#0a2540"/>
+          <rect x="262" y="260" width="96" height="34" rx="6" fill="#0a2540"/>
+          <circle cx="342" cy="193" r="5" fill="#ff5c8a"/><circle cx="342" cy="235" r="5" fill="#8fd3ff"/><circle cx="342" cy="277" r="5" fill="#8fd3ff"/>
+          <g fill="#2b5c88"><rect x="274" y="190" width="40" height="6" rx="3"/><rect x="274" y="232" width="52" height="6" rx="3"/><rect x="274" y="274" width="34" height="6" rx="3"/></g>
+          <rect x="370" y="160" width="6" height="150" fill="#8fd3ff" opacity=".35"/>
+        </g>
+        <rect x="262" y="128" width="96" height="26" rx="13" fill="url(#g2)"/>
+        <text x="310" y="146" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" font-family="Hanken Grotesk,sans-serif">Infor LN 10.7</text>
+
+        <!-- dashboard -->
+        <ellipse cx="450" cy="458" rx="100" ry="9" fill="#061527" opacity=".6"/>
+        <rect x="345" y="335" width="205" height="115" rx="14" fill="#f4f9ff"/>
+        <rect x="345" y="335" width="205" height="24" rx="12" fill="#dbe9f7"/>
+        <rect x="345" y="347" width="205" height="12" fill="#dbe9f7"/>
+        <circle cx="360" cy="347" r="4" fill="#ff5c8a"/><circle cx="373" cy="347" r="4" fill="#8fd3ff"/>
+        <text x="390" y="351" fill="#0a2540" font-size="11" font-weight="600" font-family="Hanken Grotesk,sans-serif">Sales dashboard</text>
+        <g fill="url(#g3)"><rect x="362" y="410" width="16" height="28" rx="2"/><rect x="384" y="398" width="16" height="40" rx="2"/><rect x="406" y="388" width="16" height="50" rx="2"/></g>
+        <rect x="428" y="372" width="16" height="66" rx="2" fill="#ff5c8a"/>
+        <circle cx="505" cy="400" r="26" fill="none" stroke="#dbe9f7" stroke-width="10"/>
+        <circle cx="505" cy="400" r="26" fill="none" stroke="#0a2540" stroke-width="10" stroke-dasharray="110 200" transform="rotate(-90 505 400)"/>
+
+        <!-- labels -->
+        <text x="95" y="250" fill="#b9cbe0" font-size="14" text-anchor="middle" font-family="Hanken Grotesk,sans-serif">Legacy CRM data</text>
+        <text x="174" y="122" fill="#8fd3ff" font-size="13" font-family="Hanken Grotesk,sans-serif">migrate</text>
+        <text x="174" y="138" fill="#8fd3ff" font-size="13" font-family="Hanken Grotesk,sans-serif">validate</text>
+        <text x="296" y="345" fill="#b9cbe0" font-size="14" text-anchor="middle" font-family="Hanken Grotesk,sans-serif">ERP system</text>
+        <text x="448" y="300" fill="#ff5c8a" font-size="13" text-anchor="middle" font-family="Hanken Grotesk,sans-serif">insights</text>
+        <!-- python chip -->
+        <rect x="408" y="40" width="112" height="40" rx="20" fill="#0a2540" stroke="#8fd3ff"/>
+        <text x="464" y="65" fill="#8fd3ff" font-size="14" font-weight="600" text-anchor="middle" font-family="Hanken Grotesk,sans-serif">Python · SQL</text>
+        <rect x="420" y="96" width="100" height="40" rx="20" fill="#0a2540" stroke="#ff5c8a"/>
+        <text x="470" y="121" fill="#ff5c8a" font-size="14" font-weight="600" text-anchor="middle" font-family="Hanken Grotesk,sans-serif">Power BI</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band alt" id="journey">
+  <div class="wrap">
+    <h2>My journey so far</h2>
+    <div class="tl axis" id="tl"></div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="proj">
+      <article class="card f">
+        <span class="tag k">Client project · Chennai</span>
+        <h3>ERP data migration &amp; implementation for Socomec Innovative Power Solutions</h3>
+        <div class="steps"><b>Salesforce</b><i>→</i><b>Validate</b><i>→</i><b>UAT</b><i>→</i><b>Train users</b><i>→</i><b>Infor LN 10.7</b></div>
+        <ul>
+          <li>Supported migration of business data from Salesforce to Infor LN 10.7, ensuring accurate transfer and validation</li>
+          <li>Ran User Acceptance Testing with business users to validate ERP processes and catch functional issues</li>
+          <li>Wrote user manuals and process documentation for Infor LN workflows and daily operations</li>
+          <li>Delivered hands-on training and live demos so users could perform business transactions confidently</li>
+          <li>Provided functional support, resolved queries and eased the transition to the new ERP</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="tag">Data analysis</span>
+        <h3>Blinkit sales &amp; product analysis</h3>
+        <div class="chart" aria-hidden="true"><div style="height:38%"></div><div style="height:55%"></div><div style="height:46%"></div><div style="height:70%"></div><div style="height:92%"></div><div style="height:64%"></div></div>
+        <p class="note">Illustrative chart</p>
+        <ul>
+          <li>Analysed customer purchasing patterns and product performance to identify key sales trends</li>
+          <li>Used Python, statistical techniques and Power BI dashboards to inform inventory management and pricing strategies</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Technical skills</h2>
+    <div class="skills" id="sk"></div>
+  </div>
+</section>
+
+<section class="band alt" id="certs">
+  <div class="wrap two">
+    <div>
+      <h2>Certifications</h2>
+      <div id="cert"></div>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <div class="edu">
+        <div class="when">2022 – 2026</div>
+        <h3>B.Tech, Computer Science Engineering (Artificial Intelligence &amp; Machine Learning)</h3>
+        <p>Panipat Institute of Engineering &amp; Technology, Panipat · Affiliated to Kurukshetra University</p>
+      </div>
+      <div class="edu">
+        <div class="when">2022</div>
+        <h3>Class XII (CBSE)</h3>
+        <p>Yaduvanshi Shiksha Niketan, Sector 82, Gurugram</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p>Looking for someone who understands both the business process and the data behind it? I’d love to hear from you.</p>
+    <div class="cl">
+      <a href="mailto:vardhanbansal41@gmail.com">vardhanbansal41@gmail.com</a>
+      <a href="tel:+919050943252">+91 90509 43252</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Vardhan Bansal · Gurugram, Haryana</footer>
+
+<script>
+{
+  // mobile menu
+  const nav = document.querySelector('nav'), menu = document.getElementById('menu');
+  const setMenu = open => {
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', open);
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  document.getElementById('links').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  window.addEventListener('resize', () => { if (innerWidth > 820) setMenu(false); });
+
+  // timeline on a shared 2022–2027 axis
+  const start = 2022, span = 5;
+  const pos = (y, m) => ((y - start) + (m - 1) / 12) / span * 100;
+  const rows = [
+    {n:"B.Tech CSE (AI & ML)", s:"Panipat Institute of Engg. & Tech.", a:[2022,8], b:[2026,6], c:"var(--sky)", l:"2022 – 2026"},
+    {n:"Certifications", s:"Coding Ninjas · Spoken Tutorial", a:[2023,11], b:[2024,12], c:"#5aa9d6", l:"Nov 2023 – Dec 2024"},
+    {n:"Data Analyst Intern", s:"Grades Global Immigration", a:[2024,7], b:[2024,9], c:"var(--pink)", l:"Jul – Aug 2024"},
+    {n:"ERP Functional Consultant", s:"GABAMO IT KONNECT", a:[2025,7], b:[2026,8], c:"var(--pink)", l:"Jul 2025 – Jul 2026"}
+  ];
+  const yrs = Array.from({length:span}, (_, i) => `<span>${start + i}</span>`).join('');
+  document.getElementById('tl').innerHTML =
+    `<div class="yrs">${yrs}</div>` +
+    rows.map(r => {
+      const l = pos(...r.a), w = Math.max(pos(...r.b) - l, 1.5);
+      const right = l > 35;
+      return `<div class="row tall"><div class="n">${r.n}<small>${r.s}</small></div>
+        <div class="track"><div class="bar" style="left:${l}%;width:${w}%;background:${r.c}"><span style="${right ? 'left:auto;right:0' : ''}">${r.l}</span></div></div></div>`;
+    }).join('');
+
+  const jobs = [
+    {t:"ERP Functional Consultant", o:"GABAMO IT KONNECT Private Limited", w:"July 2025 – July 2026", p:[
+      "Managed and supported ERP system operations to improve business workflow efficiency",
+      "Handled data, report generation, system monitoring and troubleshooting across ERP modules",
+      "Contributed to process optimisation, documentation, and integration of logistics, inventory and operational workflows",
+      "Gained hands-on experience in ERP implementation, business analytics, database management and user support"]},
+    {t:"Data Analyst Intern", o:"Grades Global Immigration Services Limited", w:"July 2024 – August 2024", p:[
+      "Performed data analysis in Python to extract insights and support business decisions",
+      "Applied statistical techniques for preprocessing, visualisation and inferential analysis",
+      "Built interactive Power BI dashboards to improve data-driven reporting and decision-making"]}
+  ];
+  document.getElementById('jobs').innerHTML = jobs.map(j =>
+    `<article class="job"><div><div class="when">${j.w}</div><div class="org">${j.o}</div></div>
+     <div><h3>${j.t}</h3><ul>${j.p.map(x => `<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+
+  const skills = [
+    ["Languages", ["Python","C","C++","SQL"]],
+    ["Data visualisation & BI", ["Power BI","Matplotlib","Seaborn"]],
+    ["Machine learning & AI", ["Scikit-learn","TensorFlow","Regression models"]],
+    ["Data analysis & processing", ["Excel","Pandas","NumPy"]],
+    ["Database & ERP", ["Infor LN","ERP implementation","Database management","SQL"]],
+    ["Business & tools", ["Business process analysis","Requirements gathering","UAT","Jupyter","VS Code"]]
+  ];
+  document.getElementById('sk').innerHTML = skills.map(([h, xs]) =>
+    `<div class="sk"><h3>${h}</h3><div class="chips">${xs.map(x => `<span>${x}</span>`).join('')}</div></div>`).join('');
+
+  const certs = [
+    ["Machine Learning in Python", "Coding Ninjas · Nov – Dec 2024"],
+    ["Data Structures & Algorithms in Python", "Coding Ninjas · Mar – Jul 2024"],
+    ["Python Basics", "Coding Ninjas · Feb – Mar 2024"],
+    ["C & C++", "Spoken Tutorial · Nov – Dec 2023"]
+  ];
+  document.getElementById('cert').innerHTML = certs.map(([t, s]) =>
+    `<div class="cert"><span class="dot"></span><strong>${t}</strong><small>${s}</small></div>`).join('');
+}
+</script>
+</body>
+</html>
